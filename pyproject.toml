@@ -1,0 +1,15 @@
+[project]
+name = "agents-architecture"
+version = "0.1.0"
+description = "Durable architecture skeleton for AI agents from Habr series"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "sqlalchemy>=2.0.35",
+  "uvicorn>=0.30.6",
+  "pydantic>=2.8.2",
+]
+
+[project.scripts]
+agents-architecture-api = "agents_architecture.api:run"
